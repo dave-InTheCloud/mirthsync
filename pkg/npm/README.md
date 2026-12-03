@@ -1,11 +1,18 @@
-# @saga-it/mirthsync
+# @dave-inthecloud/mirthsync
 
 DevOps tool for Mirth Connect and Open Integration Engine version control and CI/CD automation.
+
+> **Fork notice:** this is a fork of [@saga-it/mirthsync](https://www.npmjs.com/package/@saga-it/mirthsync)
+> by Saga IT. It is mirthSync 3.10.0 plus a fix not yet released upstream: a pushed
+> channel is put in the group named by the folder its file is in, also when it is
+> pushed alone with `-r`. Before, a channel added to or moved into a group folder
+> stayed where it was or landed in the Default Group. Once that fix is released
+> upstream, switch back to `@saga-it/mirthsync`.
 
 ## Installation
 
 ```bash
-npm install -g @saga-it/mirthsync
+npm install -g @dave-inthecloud/mirthsync
 ```
 
 ## Prerequisites
