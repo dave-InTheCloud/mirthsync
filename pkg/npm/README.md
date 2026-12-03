@@ -11,8 +11,9 @@ DevOps tool for Mirth Connect and Open Integration Engine version control and CI
 > switch back to `@saga-it/mirthsync`.
 >
 > 3.10.1 put channels in their folder's group on every push, without a flag. 3.10.2
-> makes it opt-in and, without `-f`, leaves alone a channel whose group was changed
-> on the server since the last pull.
+> makes it opt-in, leaves alone, without `-f`, a channel whose group was changed on
+> the server since the last pull, and rewrites the local `index.xml` of the groups a
+> push changes, as a pull would.
 
 ## Installation
 
