@@ -1,11 +1,23 @@
-# @saga-it/mirthsync
+# @dave-inthecloud/mirthsync
 
 DevOps tool for Mirth Connect and Open Integration Engine version control and CI/CD automation.
+
+> **Fork notice:** this is a fork of [@saga-it/mirthsync](https://www.npmjs.com/package/@saga-it/mirthsync)
+> by Saga IT. It is mirthSync 3.10.0 plus a push flag not yet released upstream,
+> `--update-channel-groups`: each pushed channel is put in the group named by the
+> folder its file is in, also when it is pushed alone with `-r`. Without the flag,
+> pushes behave as in 3.10.0. Once the flag is released upstream
+> ([SagaHealthcareIT/mirthsync#120](https://github.com/SagaHealthcareIT/mirthsync/pull/120)),
+> switch back to `@saga-it/mirthsync`.
+>
+> 3.10.1 put channels in their folder's group on every push, without a flag. 3.10.2
+> makes it opt-in and, without `-f`, leaves alone a channel whose group was changed
+> on the server since the last pull.
 
 ## Installation
 
 ```bash
-npm install -g @saga-it/mirthsync
+npm install -g @dave-inthecloud/mirthsync
 ```
 
 ## Prerequisites
