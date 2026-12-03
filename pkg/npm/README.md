@@ -12,8 +12,8 @@ DevOps tool for Mirth Connect and Open Integration Engine version control and CI
 >
 > 3.10.1 put channels in their folder's group on every push, without a flag. 3.10.2
 > makes it opt-in, leaves alone, without `-f`, a channel whose group was changed on
-> the server since the last pull, and rewrites the local `index.xml` of the groups a
-> push changes, as a pull would.
+> the server since the last pull, and applies a push's moves to the local
+> `index.xml` of the groups it changes.
 
 ## Installation
 
